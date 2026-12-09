@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Code Trail</title>
+  <rect width="32" height="32" rx="7" fill="#0d1117"/>
+  <path d="M8.5 23.5 C 8.5 15, 23.5 17, 23.5 8.5" fill="none" stroke="#f7df1e" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="0.01 5"/>
+  <circle cx="8.5" cy="23.5" r="3.2" fill="none" stroke="#f7df1e" stroke-width="2"/>
+  <circle cx="23.5" cy="8.5" r="3.6" fill="#f7df1e"/>
+</svg>
