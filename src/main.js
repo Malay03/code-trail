@@ -1,4 +1,4 @@
-// JS Playground: wires the JSQuest editor + Runner (which drives the step-by-step interpreter)
+// CodeTrail: wires the JSQuest editor + Runner (which drives the step-by-step interpreter)
 // into a standalone page. No course features: just write code and run it.
 import { CodeEditor } from './ui/editor.js';
 import { Runner, SPEEDS } from './ui/runner.js';

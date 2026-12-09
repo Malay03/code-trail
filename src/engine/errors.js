@@ -149,7 +149,7 @@ export function explainError(err, src, names = []) {
 
   return {
     kind: 'internal',
-    title: 'Something went wrong in the playground',
+    title: 'Something went wrong in CodeTrail',
     message: String(err && err.message ? err.message : err),
     hint: 'This is a bug in the learning tool, not in your code. Try running again.',
     start: 0,

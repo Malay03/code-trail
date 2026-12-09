@@ -380,7 +380,7 @@ export class Interpreter {
   }
 
   unsupported(what, node) {
-    return new InterpreterFatal('NotSupported', `${what} isn't supported in this playground yet.`, node);
+    return new InterpreterFatal('NotSupported', `${what} isn't supported in CodeTrail yet.`, node);
   }
 
   declare(scope, name, kind, value, init = true) {
