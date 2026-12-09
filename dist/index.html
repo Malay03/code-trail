@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JS Playground: step-by-step JavaScript</title>
+    <script type="module" crossorigin src="./assets/index-WjJSQjL1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BYDy57B3.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand"><span class="logo">JS</span> Playground</div>
+      <div class="top-tools">
+        <label class="field">
+          <span>Examples</span>
+          <select id="examples"><option value="">Load an example…</option></select>
+        </label>
+        <label class="field">
+          <span>My snippets</span>
+          <select id="snippets"><option value="">Saved snippets…</option></select>
+        </label>
+        <button class="btn ghost" id="saveSnippet" title="Save the current code as a named snippet">Save</button>
+        <button class="btn ghost" id="deleteSnippet" title="Delete the selected snippet" disabled>Delete</button>
+        <button class="btn ghost" id="newBtn" title="Start with an empty editor">New</button>
+        <button class="btn ghost" id="shareBtn" title="Copy a link that contains this code">Copy link</button>
+        <button class="btn ghost" id="resetLayout" title="Put all panels back to their default sizes">Reset layout</button>
+        <div class="font-size" role="group" aria-label="Editor font size">
+          <button class="btn ghost sq" id="fontDown" aria-label="Smaller font">A−</button>
+          <button class="btn ghost sq" id="fontUp" aria-label="Larger font">A+</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout" id="layout">
+      <section class="workspace" aria-label="Code">
+        <div class="file-bar">
+          <div class="file-tabs" role="tablist">
+            <button class="file-tab on" data-file="js" role="tab" aria-selected="true">script.js</button>
+            <button class="file-tab" data-file="html" role="tab" aria-selected="false">page.html <span class="ro">optional</span></button>
+          </div>
+          <span class="fine kbd-hint"><kbd>Ctrl</kbd>+<kbd>Enter</kbd> run · <kbd>Ctrl</kbd>+<kbd>Space</kbd> suggest</span>
+        </div>
+        <div class="editor-host" id="jsHost"></div>
+        <div class="editor-host" id="htmlHost" hidden></div>
+
+        <div class="toolbar">
+          <div class="tb-group" id="idleControls">
+            <button class="btn primary" id="runStep" title="Animate the program one step at a time">▶ Step through</button>
+            <button class="btn" id="runFast" title="Run instantly (Ctrl+Enter)">⚡ Run</button>
+          </div>
+          <div class="tb-group" id="runControls" hidden>
+            <button class="btn" id="pauseBtn">⏸ Pause</button>
+            <button class="btn" id="stepBtn" disabled>⏭ Next step</button>
+            <button class="btn danger" id="stopBtn">■ Stop</button>
+          </div>
+          <span class="live-badge" id="liveBadge" hidden>● LIVE</span>
+          <label class="speed">
+            Speed
+            <input type="range" id="speed" min="0" max="4" step="1" />
+            <span id="speedLabel"></span>
+          </label>
+        </div>
+        <div class="explain" id="explain" aria-live="polite">Write some JavaScript, then press ▶ Step through to watch it run line by line.</div>
+      </section>
+
+      <div class="vsplit" id="vsplit" role="separator" aria-orientation="vertical" aria-label="Resize editor and output" aria-valuemin="25" aria-valuemax="78" tabindex="0" title="Drag to resize · double-click to reset"></div>
+
+      <section class="side" id="stack" aria-label="Output">
+        <div class="panel" id="pagePanel" data-grow="1" hidden>
+          <div class="panel-head">
+            <span class="ph-title"><button class="collapse-btn" aria-label="Collapse page preview">▾</button>Page preview</span>
+            <span class="fine" id="previewHint">Run your code to wake the page up</span>
+          </div>
+          <div class="panel-body preview-host" id="preview"></div>
+        </div>
+        <div class="hsplit" role="separator" aria-orientation="horizontal" aria-label="Resize panels" tabindex="0" title="Drag to resize · double-click to reset"></div>
+        <div class="panel" id="varsPanel" data-grow="0.9">
+          <div class="panel-head">
+            <span class="ph-title"><button class="collapse-btn" aria-label="Collapse variables">▾</button>Variables</span>
+            <span class="fine">updates while stepping</span>
+          </div>
+          <div class="panel-body vars" id="vars"></div>
+        </div>
+        <div class="hsplit" role="separator" aria-orientation="horizontal" aria-label="Resize panels" tabindex="0" title="Drag to resize · double-click to reset"></div>
+        <div class="panel" id="consolePanel" data-grow="1.2">
+          <div class="panel-head">
+            <span class="ph-title"><button class="collapse-btn" aria-label="Collapse console">▾</button>Console</span>
+            <button class="btn ghost tiny" id="clearCon">Clear</button>
+          </div>
+          <div class="panel-body console" id="console"></div>
+        </div>
+      </section>
+    </main>
+
+  </body>
+</html>
